@@ -1,0 +1,25 @@
+{
+    "name": "awesome-toc-generator",
+    "version": "1.0.0",
+    "description": "Generates a Table of Contents for Markdown files",
+    "main": "index.js",
+    "bin": {
+        "awesome-toc-generator": "./index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "awesome-list",
+        "toc",
+        "generator",
+        "markdown"
+    ],
+    "author": "Anzul Aqeel",
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^4.1.2",
+        "commander": "^9.4.1",
+        "github-slugger": "^2.0.0"
+    }
+}
